@@ -3,13 +3,15 @@ updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: weekly
+      interval: "weekly"
+      day: "monday"
+      time: "02:00"
+      timezone: "Asia/Jakarta"
     open-pull-requests-limit: 5
     groups:
-      minor-and-patch:
+      npm-minor-patch:
+        patterns:
+          - "*"
         update-types:
           - "minor"
           - "patch"
-    day: monday
-    time: "02:00"
-    timezone: Asia/Jakarta
